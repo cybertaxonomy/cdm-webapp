@@ -104,15 +104,6 @@
               <groupId>eu.etaxonomy</groupId>
               <artifactId>cdmlib-remote-webapp</artifactId>
             </overlay>
-          
-          
-          
-          
-          
-          
-          
-          
-          
 <!--            <overlay>-->
 <!--              <groupId>eu.etaxonomy</groupId>-->
 <!--              <artifactId>cdm-vaadin</artifactId>-->
@@ -194,14 +185,6 @@
             </configuration>
             <goals>
               <goal>enforce</goal>
-            
-            
-            
-            
-            
-            
-            
-            
               <!-- Binds by default to the lifecycle phase: validate -->
             </goals>
           </execution>
