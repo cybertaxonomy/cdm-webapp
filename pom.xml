@@ -7,8 +7,8 @@
   <packaging>war</packaging>
   <name>CDM Webapp</name>
   <properties>
-    <cdmlib.version>6.3.0-SNAPSHOT</cdmlib.version>
-    <cdm.vaadin.version>6.3.0-SNAPSHOT</cdm.vaadin.version>
+    <cdmlib.version>6.3.0</cdmlib.version>
+    <cdm.vaadin.version>6.3.0</cdm.vaadin.version>
   </properties>
   <repositories>
     <!-- the cdm internal repository -->
@@ -104,6 +104,8 @@
               <groupId>eu.etaxonomy</groupId>
               <artifactId>cdmlib-remote-webapp</artifactId>
             </overlay>
+          
+          
 <!--            <overlay>-->
 <!--              <groupId>eu.etaxonomy</groupId>-->
 <!--              <artifactId>cdm-vaadin</artifactId>-->
@@ -185,6 +187,8 @@
             </configuration>
             <goals>
               <goal>enforce</goal>
+            
+            
               <!-- Binds by default to the lifecycle phase: validate -->
             </goals>
           </execution>
